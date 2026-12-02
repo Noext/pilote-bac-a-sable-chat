@@ -2,3 +2,7 @@
 export function bonjour(nom) {
   return "Bonjour " + nom
 }
+
+export function auRevoir(nom) {
+  return "Au revoir " + nom
+}

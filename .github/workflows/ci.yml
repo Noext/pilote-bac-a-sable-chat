@@ -12,3 +12,4 @@ jobs:
         with:
           node-version: 22
       - run: node --test
+      - run: node scripts/verif-ci.mjs

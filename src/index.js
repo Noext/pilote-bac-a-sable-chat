@@ -6,3 +6,7 @@ export function bonjour(nom) {
 export function auRevoir(nom) {
   return "Au revoir " + nom
 }
+
+export function aBientot(nom) {
+  return "À bientôt " + nom
+}

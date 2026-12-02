@@ -3,7 +3,7 @@ import assert from "node:assert/strict"
 import { aBientot, aPlus, auRevoir, bonjour } from "../src/index.js"
 
 test("bonjour salue", () => {
-  assert.equal(bonjour("Maxime"), "Bonjour Maxime")
+  assert.equal(bonjour("Maxime"), "Bonjour Maxime !")
 })
 
 test("auRevoir dit au revoir", () => {

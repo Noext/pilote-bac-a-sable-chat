@@ -10,14 +10,14 @@ Le projet est un module ES (`"type": "module"` dans `package.json`) : la fonctio
 import { bonjour } from "./src/index.js"
 
 console.log(bonjour("Maxime"))
-// Affiche : Bonjour Maxime
+// Affiche : Bonjour Maxime !
 ```
 
-La fonction prend un nom et renvoie la chaîne `"Bonjour " + nom`, sans rien modifier : le nom est donc recopié tel quel.
+La fonction prend un nom et renvoie la chaîne `"Bonjour " + nom + " !"` : le nom est recopié tel quel, et la salutation se termine par un point d exclamation.
 
 Pour essayer sans créer de fichier, depuis la racine du projet :
 
 ```sh
 node --input-type=module -e 'import { bonjour } from "./src/index.js"; console.log(bonjour("Maxime"))'
-# Affiche : Bonjour Maxime
+# Affiche : Bonjour Maxime !
 ```

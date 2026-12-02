@@ -10,3 +10,7 @@ export function auRevoir(nom) {
 export function aBientot(nom) {
   return "À bientôt " + nom
 }
+
+export function aPlus(nom) {
+  return "À plus " + nom
+}
